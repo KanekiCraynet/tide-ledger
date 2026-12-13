@@ -1,0 +1,29 @@
+/* Tide Ledger page shell: dark harbour backdrop, canvas centred, no scrollbars. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #07131f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #d9e6dd;
+}
+#stage { width: min(1280px, 100vw); padding: 8px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid #2c4a3e;
+  border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65);
+  background: #0b2233;
+  cursor: crosshair;
+}
+#hint {
+  margin: 8px 2px 0;
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: #9fb8a8;
+}
